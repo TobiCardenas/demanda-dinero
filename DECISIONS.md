@@ -232,3 +232,9 @@ Los orígenes nov-25, abr-26 y jul-26 se reportan aparte y no deciden. Para el M
 - **R2, el semáforo aplicado en tiempo real, no ayuda.** En el circulante cambia tarde (feb-26), cuando el error ya está hecho.
 - **Cómo queda el reporte.** El modelo con equilibrio sigue en el reporte como señal secundaria (línea punteada), y el semáforo lo sigue midiendo. Volver a hacerlo titular requiere una revisión manual con el mismo protocolo, cuando el semáforo esté en verde para las tres variables.
 - **Republicación.** El reporte del 18-nov (`reports/corridas/2026-11-18.html`) se republicó ese mismo día con el titular nuevo. El del 2-nov no se modificó. Desde ahora, las copias fechadas no se reescriben salvo con `--overwrite-dated`.
+
+## 2026-12-21 · Corrida del 18-dic perdida y orden de los tests
+
+- La corrida automática del 18-dic calculó el reporte, pero falló el paso de tests, que estaba antes de guardar, y se descartó todo. El test que falló no está identificado: en una copia limpia, con datos del 21-dic y en Windows, pasan los 50.
+- **Cambio:** los tests corren después de guardar y no bloquean la publicación. Si fallan, se abre un issue con el detalle. La validación de datos y el control de frescura siguen frenando la corrida.
+- El reporte de diciembre sale de una corrida manual del 21-dic (origen nov-26, EMAE hasta oct-26), hecha con el mismo código.

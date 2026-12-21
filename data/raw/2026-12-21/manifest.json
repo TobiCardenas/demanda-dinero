@@ -1,0 +1,209 @@
+{
+  "bcra_catalog.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias?limit=3000",
+    "sha256": "6bbd41f9f1819d9334699a0dda8fbb67d19d37d0e1c4dac753fe72b767932521",
+    "bytes": 1085958,
+    "downloaded_at": "2026-12-21T16:51:03"
+  },
+  "bcra_circ_public_67.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/67",
+    "sha256": "be66ff377f98a67b9ad3b4af73ef1d82861d555d49a44d9f9d7d062971f8f884",
+    "bytes": 120145,
+    "downloaded_at": "2026-12-21T16:51:04",
+    "catalog_desc": "Billetes y monedas en poder del público",
+    "n": 2662
+  },
+  "bcra_circ_public_pv_17.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/17",
+    "sha256": "9a268ae0fd309bc5a5ad3e77f0eb8525059b80400d40744f1a0f9b6391bcb27c",
+    "bytes": 119481,
+    "downloaded_at": "2026-12-21T16:51:05",
+    "catalog_desc": "Billetes y monedas en poder del público",
+    "n": 2663
+  },
+  "bcra_cheques_canc_69.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/69",
+    "sha256": "bd76d90608438369ab7c94c46f52a08ca6d027144e5e271847136f89df817e56",
+    "bytes": 104577,
+    "downloaded_at": "2026-12-21T16:51:06",
+    "catalog_desc": "Cheques cancelatorios",
+    "n": 2662
+  },
+  "bcra_m2_trans_priv_197.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/197",
+    "sha256": "d348ed66c53ed08610a7b52ae5d7e29bf05f67306345a0e12e01b4b8d2240e4f",
+    "bytes": 68630,
+    "downloaded_at": "2026-12-21T16:51:07",
+    "catalog_desc": "M2 transaccional del sector privado",
+    "n": 1444
+  },
+  "bcra_cc_priv_94.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/94",
+    "sha256": "d45617aa1950324bec3b306d54d119452ae5903d36dd7bf315f8b462d10edddb",
+    "bytes": 119427,
+    "downloaded_at": "2026-12-21T16:51:08",
+    "catalog_desc": "Cuentas corrientes del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_ca_priv_95.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/95",
+    "sha256": "33480ba0dd1425092863ff414ab107e7a57483fd3f42b203321ffecab708aac8",
+    "bytes": 119504,
+    "downloaded_at": "2026-12-21T16:51:09",
+    "catalog_desc": "Cajas de ahorro del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_pf_priv_96.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/96",
+    "sha256": "f0549634a7f777525923dcef3fafb1de6a886567653e44ae41c4799b752c6cea",
+    "bytes": 124057,
+    "downloaded_at": "2026-12-21T16:51:10",
+    "catalog_desc": "Depósitos a plazo no ajustables por CER/UVAS del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_pf_uva_priv_97.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/97",
+    "sha256": "1d82f089ab8d40af2f86516598c92ed3176a9457b6677a2680c632eaa76bbc99",
+    "bytes": 119237,
+    "downloaded_at": "2026-12-21T16:51:10",
+    "catalog_desc": "Depósitos a plazo ajustables por CER/UVAS del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_other_dep_priv_98.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/98",
+    "sha256": "ba5e3baa228b7579224a6220c3427e868760ddd172933c5c5aff21117d50c41d",
+    "bytes": 116524,
+    "downloaded_at": "2026-12-21T16:51:11",
+    "catalog_desc": "Otros depósitos del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_dep_priv_total_106_106.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/106",
+    "sha256": "216e153c4ad68b69fa96127102bba235a4474e2f74bdfbeecca0216cb3460745",
+    "bytes": 127186,
+    "downloaded_at": "2026-12-21T16:51:12",
+    "catalog_desc": "Depósitos del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_dep_priv_usd_104_104.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/104",
+    "sha256": "051f34191d175a626e3e2316a71d2a73737e4fa8954bd12effb148582782ae1d",
+    "bytes": 125563,
+    "downloaded_at": "2026-12-21T16:51:13",
+    "catalog_desc": "Depósitos del sector privado no financiero",
+    "n": 2662
+  },
+  "bcra_rate_pf30_12.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/12",
+    "sha256": "aa400e1d66f636678a5dfcb588dc1b61c1b78fc86e115e648f83341628d7c886",
+    "bytes": 109114,
+    "downloaded_at": "2026-12-21T16:51:14",
+    "catalog_desc": "Tasa de interés de depósitos a 30 días de plazo en entidades financieras",
+    "n": 2664
+  },
+  "bcra_rate_badlar_7.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/7",
+    "sha256": "b694317386c6caf2feaea3f01ee526bc37a45b150c410a0c5be597d8c6785d5a",
+    "bytes": 112259,
+    "downloaded_at": "2026-12-21T16:51:15",
+    "catalog_desc": "Tasa de interés BADLAR de bancos privados",
+    "n": 2664
+  },
+  "bcra_rate_tamar_44.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/44",
+    "sha256": "c1a828852112840182d783ff8cdedc33b20987e7c43613fe58d0423590878f73",
+    "bytes": 22408,
+    "downloaded_at": "2026-12-21T16:51:16",
+    "catalog_desc": "Tasa de interes TAMAR de bancos privados",
+    "n": 531
+  },
+  "bcra_fx_a3500_5.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/5",
+    "sha256": "d8aed855faeee1de06fd9c92f889eaf7c87dddc25fd4025d361d5d73c850cd98",
+    "bytes": 114817,
+    "downloaded_at": "2026-12-21T16:51:17",
+    "catalog_desc": "Tipo de cambio mayorista de referencia",
+    "n": 2665
+  },
+  "bcra_infl_bcra_27.json": {
+    "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/27",
+    "sha256": "a98be6c0630bf0950454b969e4d94e1fc03f2ece3caaafa6ed9f1273b94ca35f",
+    "bytes": 5147,
+    "downloaded_at": "2026-12-21T16:51:18",
+    "catalog_desc": "Inflación mensual.",
+    "n": 131
+  },
+  "indec_ipc_divisiones.csv": {
+    "source": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+    "sha256": "8fdf71435a53c4f0cc62a70287ba3a67c7e7f2adbfa9d4bfcc2fc3c059dc5a6a",
+    "bytes": 1263534,
+    "downloaded_at": "2026-12-21T16:51:18"
+  },
+  "indec_emae.xls": {
+    "source": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_emae_mensual_base2004.xls",
+    "sha256": "a3eaac4692ce0175f85d89170db251f85126f7a243989459bbd2ba4a7495eeb0",
+    "bytes": 71680,
+    "downloaded_at": "2026-12-21T16:51:19"
+  },
+  "datosgob_ipc_core.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INUCLEONAL_DICI_M_19",
+    "sha256": "de2c0a35dfa0f87ec36ecad01a4f47aa9c4ae6d4150018e09b9c8d9479c44ac6",
+    "bytes": 6583,
+    "downloaded_at": "2026-12-21T16:51:20"
+  },
+  "datosgob_ipc_headline_dg.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
+    "sha256": "dbab05a6206eb54aa88f7bca6f1decb517b85655c45da40d11a0112f3ad362e1",
+    "bytes": 6589,
+    "downloaded_at": "2026-12-21T16:51:21"
+  },
+  "datosgob_emae_orig_dg.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=143.3_NO_PR_2004_A_21",
+    "sha256": "a859af7efc0ea6eaa7e70155fa5dcfea6f0e2710d98529bab192f70331def3ef",
+    "bytes": 13027,
+    "downloaded_at": "2026-12-21T16:51:22"
+  },
+  "datosgob_emae_sa_dg.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=143.3_NO_PR_2004_A_31",
+    "sha256": "46561fa7947f12e454be7fdd6b079abdda66683ee2912e32c59451198a8125e7",
+    "bytes": 13067,
+    "downloaded_at": "2026-12-21T16:51:24"
+  },
+  "datosgob_gdp_nominal_q.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=9.2_PPC_2004_T_22",
+    "sha256": "3303ed0c8557a4788c13f1042fcea16d0a46e3b36b1ae5b1d9cae25d5b659923",
+    "bytes": 6788,
+    "downloaded_at": "2026-12-21T16:51:25"
+  },
+  "datosgob_gdp_real_q.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=4.2_OGP_2004_T_17",
+    "sha256": "390af0a8436e1a973482797c25882f70b59b8d97c884f38c6585568e55c35d16",
+    "bytes": 6645,
+    "downloaded_at": "2026-12-21T16:51:26"
+  },
+  "datosgob_gdp_real_sa_q.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=3.2_OGP_D_2004_T_17",
+    "sha256": "f3234d64d4494cdb9eba5291b56521278fe86e785bd28abf7c4d2e78d9adcd8d",
+    "bytes": 6772,
+    "downloaded_at": "2026-12-21T16:51:27"
+  },
+  "datosgob_gdp_deflator_q.json": {
+    "source": "https://apis.datos.gob.ar/series/api/series/?ids=23.2_PIBPM_2004_T_38",
+    "sha256": "4be78f23049d86e7e8c129691e7eeed228a712ceb7363eda295237d8a5028810",
+    "bytes": 6802,
+    "downloaded_at": "2026-12-21T16:51:28"
+  },
+  "bcra_pagos_minoristas.xlsx": {
+    "source": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Informes/series-informe-mensual-pagos-minoristas-2026-10.xlsx",
+    "sha256": "c652f6a4346e5c575aa8345cc058e8854b1372501f5ab01e521bfa7640e7f1d8",
+    "bytes": 173375,
+    "downloaded_at": "2026-12-21T16:51:34",
+    "edition": "2026-10"
+  },
+  "bcra_rem_historico.xlsx": {
+    "source": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-historico.xlsx",
+    "sha256": "f6faf3b2ef44fad53557a7d40ec7890ec4553610a9f9e8cf54d1ad6bcf10f639",
+    "bytes": 1680935,
+    "downloaded_at": "2026-12-21T16:51:35"
+  }
+}
